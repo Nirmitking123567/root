@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 My App is Live! 🎉</h1>
+    <p>Hello from GitHub Pages.</p>
+
+    <button onclick="sayHello()">Click Me</button>
+
+    <p id="message"></p>
+
+    <script>
+        function sayHello() {
+            document.getElementById("message").innerText =
+                "You clicked the button!";
+        }
+    </script>
+</body>
+</html>
